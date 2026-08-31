@@ -11,3 +11,5 @@ function autenticarUsuario(usuario, senha) {
 }
 
 module.exports = { autenticarUsuario };
+
+//Alteração para o pull request
